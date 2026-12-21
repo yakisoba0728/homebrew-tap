@@ -1,6 +1,6 @@
 cask "tunepresence" do
-  version "1.4.0"
-  sha256 "24e2b1a29993f9c59058eb3b231469ebe4c256f8677a8982a5ea48c284d3ce5c"
+  version "1.5.0"
+  sha256 "bfd35e44615531bb9c896a5556ac265ca394c67066e638095b75a828ad1a0552"
 
   url "https://github.com/yakisoba0728/TunePresence/releases/download/v#{version}/TunePresence-#{version}.zip"
   name "TunePresence"
