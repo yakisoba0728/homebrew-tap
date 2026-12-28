@@ -7,7 +7,7 @@ cask "tunepresence" do
   desc "Shows Apple Music, Spotify, Tidal and YouTube Music as Discord Rich Presence"
   homepage "https://github.com/yakisoba0728/TunePresence"
 
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "TunePresence.app"
 
